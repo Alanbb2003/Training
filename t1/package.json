@@ -1,0 +1,17 @@
+{
+  "name": "t1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "alternative-flavor.js",
+  "scripts": {
+    "dev":"nodemon app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
